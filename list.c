@@ -178,7 +178,7 @@ Elm *l_search(List *p, const char id[])
             return q;
     }
 
-    return 0;        /*
+    return NULL;        /*
           Энд хайх үйлдлийг хийнэ үү.
          */
 }
